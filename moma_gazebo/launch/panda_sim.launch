@@ -184,7 +184,7 @@
         output="screen"/> -->
 
     <!-- Launch grasp node -->
-    <node pkg="latobj" type="grasp_object.py" name="grasp_object" 
+    <node pkg="obj_interaction_sim" type="grasp_object.py" name="grasp_object" 
       args="$(arg out_path) $(arg obj_name)" output="screen"/>
 
     <!-- Lauch rosbag record -->
