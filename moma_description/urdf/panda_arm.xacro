@@ -254,11 +254,17 @@
               <gripper_link>${arm_id}_leftfinger</gripper_link>
               <gripper_link>${arm_id}_rightfinger</gripper_link>
             </arm>
+          <!-- was set to 100 before -->
           <forces_angle_tolerance>100</forces_angle_tolerance>
-          <update_rate>20</update_rate>
-          <grip_count_threshold>2</grip_count_threshold>
-          <max_grip_count>8</max_grip_count>
-          <release_tolerance>0.005</release_tolerance>
+          <!-- was set to 20 before -->
+          <update_rate>100</update_rate>
+          <!-- was set to 4 before -->
+          <grip_count_threshold>4</grip_count_threshold>
+          <!-- was set to 8 -->
+          <max_grip_count>200</max_grip_count>
+          <!-- was set to 0.005, increase seemed to help with the stdv outliers -->
+          <release_tolerance>0.5</release_tolerance>
+          <!-- was originally set to false -->
           <disable_collisions_on_attach>false</disable_collisions_on_attach>
           <contact_topic>__default_topic__</contact_topic>
         </plugin>

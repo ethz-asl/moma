@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- Launch grasp node -->
+    <node pkg="obj_interaction_sim" type="grasp_object.py" name="grasp_object" 
+      args="$(arg out_path) $(arg obj_name)" output="screen"/>
+      
+</launch>
